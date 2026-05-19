@@ -1,0 +1,1 @@
+Willkommen im Webprojekt-Wiki. Hier finden sich alle relevanten Informationen zu den Inhalten der Webseite.
